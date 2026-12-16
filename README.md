@@ -31,3 +31,10 @@ Native macOS GUI for yt-dlp to download videos and audio from YouTube and hundre
 ```bash
 brew install carlosxfelipe/tap/video-downloader
 ```
+
+### Velocitty ⚡
+Fast, intuitive terminal emulator in Rust & GPUI.
+
+```bash
+brew install carlosxfelipe/tap/velocitty
+```
