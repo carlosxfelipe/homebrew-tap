@@ -1,6 +1,6 @@
 cask "velocitty" do
-  version "2.0.0"
-  sha256 "f43b4bf95cd624fd64e112217ce0e387ab476063cad65f552f24fc6c75130e4f"
+  version "2.0.1"
+  sha256 "07107348e8b67ee860eaeef9fc553b3f740d8414a548cb014dfc15d2a71911b5"
 
   url "https://github.com/carlosxfelipe/velocitty/releases/download/v#{version}/Velocitty-#{version}-darwin-arm64.dmg"
   name "Velocitty"
