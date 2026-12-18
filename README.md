@@ -38,3 +38,10 @@ Fast, intuitive terminal emulator in Rust & GPUI.
 ```bash
 brew install carlosxfelipe/tap/velocitty
 ```
+
+### Files 📁
+Fast macOS file manager in Rust & GPUI inspired by GNOME Files.
+
+```bash
+brew install carlosxfelipe/tap/files
+```
